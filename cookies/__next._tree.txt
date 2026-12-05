@@ -1,7 +1,7 @@
-:HL["/congreso_murcia-preview/_next/static/chunks/14v6e9ky4r8xr.css","style"]
+:HL["/congreso_murcia-preview/_next/static/chunks/02ust4obsx61t.css","style"]
 :HL["/congreso_murcia-preview/_next/static/media/f7b48c08887b43f1-s.p.0bzcjdl2q1bg1.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
-:HL["https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined&icon_names=close,menu,mic,picture_as_pdf&display=block","style"]
+:HL["https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined&icon_names=close,mail,menu,mic,picture_as_pdf&display=block","style"]
 :HL["https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"cookies","h":96,"c":"$Q2"}]]
-0:{"b":"650Uq0aBJ-xxxcn5J33zV","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"RJyOeehnbVMzbkKVUX6yo","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
